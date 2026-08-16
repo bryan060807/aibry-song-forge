@@ -1,0 +1,6 @@
+{
+  "name": "AIBRY Song Forge",
+  "description": "A private AI songwriting generator designed for an artist whose core identity is Metal, Emotion, and Chaos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
